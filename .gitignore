@@ -1,0 +1,4 @@
+ids_env/
+__pycache__/
+*.pdf
+log_serangan.txt
